@@ -14,6 +14,11 @@ grep: my_grep.c
 wc: my_wc.c
 	$(COMPILE) my_wc.c -o dist/wc && cp dist/wc wc_test_files
 
+find: my_find.c
+	$(COMPILE) my_find.c -o dist/find
+
+tree: my_tree.c
+	$(COMPILE) my_tree.c -o dist/tree
 test: test.c
 	$(COMPILE) test.c -o dist/test
 
