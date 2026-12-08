@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+Linux is a family of open-source Unix-like operating systems.
+This is a short text file created from the command line.
